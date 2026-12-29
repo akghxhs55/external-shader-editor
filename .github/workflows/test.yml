@@ -27,6 +27,10 @@ jobs:
             os: ubuntu-latest
           - godot-version: 4.7.0
             os: windows-latest
+          - godot-version: 4.8.0
+            os: ubuntu-latest
+          - godot-version: 4.8.0
+            os: windows-latest
 
     steps:
       - name: Check out repository
